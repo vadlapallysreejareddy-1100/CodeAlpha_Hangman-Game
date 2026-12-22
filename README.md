@@ -29,5 +29,5 @@ The objective is to guess the hidden word by entering one letter at a time.
 ## Output
 The program displays the guessed letters and the remaining chances.
 
-## Conclusion
-This project helped me understand Python basics and improve my programming skills.
+## What i learned
+This project helped me  to the understand Python basics and improve my programming skills.
