@@ -2,7 +2,7 @@
  Task 1 – Hangman Game
 
 ## Project Description
-Hangman is a simple word-guessing game developed using Python.
+Hangman is a simple word-guessing game developed by using Python.
 
 ## Objective
 The objective is to guess the hidden word by entering one letter at a time.
@@ -19,6 +19,7 @@ The objective is to guess the hidden word by entering one letter at a time.
 - For loop
 - If-else statements
 - User input
+- Strings
 
 ## How to Run
 1. Open the Python file.
@@ -29,5 +30,5 @@ The objective is to guess the hidden word by entering one letter at a time.
 ## Output
 The program displays the guessed letters and the remaining chances.
 
-## What i learned
+## What I learned
 This project helped me  to the understand Python basics and improve my programming skills.
